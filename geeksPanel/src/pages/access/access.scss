@@ -1,0 +1,58 @@
+.header-actions {
+    display: flex;
+    justify-content: flex-end;
+}
+
+.add-site-btn {
+    background: transparent;
+    border: 1px solid #FEE642;
+    color: #FEE642;
+    padding: 10px 20px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.control {
+    &__table {
+        width: 100%;
+        border-collapse: separate;
+        border-spacing: 0 8px;
+    }
+
+    &__cells {
+        color: #FEE642;
+        text-align: left;
+        padding: 20px;
+        font-size: 16px;
+    }
+
+    &__cell {
+        padding: 12px 20px;
+        color: #FFFFFF;
+        background: #34363D;
+        max-width: 420px;
+
+        &:first-child { border-radius: 12px 0 0 12px; }
+        &:last-child { border-radius: 0 12px 12px 0; }
+    }
+}
+
+.domain-wrapper {
+    display: block;
+    max-width: 400px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.dropdown {
+    width: 140px;
+    position: relative;
+}
+
+.delete-btn {
+    background: none;
+    border: none;
+    cursor: pointer;
+}
